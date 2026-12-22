@@ -2,7 +2,7 @@
 
 Backend and deployment prototype for an AI-assisted job-search platform.
 
-## Implemented in This Repository
+## Implemented
 
 - FastAPI application entry point and API routers
 - Authentication, user, resume, job, application, agent, chat, and health routes
@@ -14,6 +14,20 @@ Backend and deployment prototype for an AI-assisted job-search platform.
 - Google Cloud deployment scripts
 - Backend tests
 - OpenTelemetry and structured logging setup
+
+These items are visible as source code or configuration in this repository.
+
+## Mock/Demo
+
+- Job-search responses currently use mock listing data.
+- Some resume-analysis and agent responses are demonstration data or fixed examples rather than live provider integrations.
+- Live job-provider credentials and an external job API integration are not demonstrated as configured.
+
+## Planned / Not Populated
+
+- A React/TypeScript frontend tree is described and partially referenced, but the repository does not contain a complete populated dashboard application.
+- Production React build scripts, frontend tests, and live frontend deployments are not visible.
+- Full PDF/DOCX parsing, cover-letter generation, interview coaching, career-roadmap, and salary-insight flows should be treated as planned unless their implementation is visible in source.
 
 ## Visible Stack
 
